@@ -1,0 +1,9 @@
+===== TEXT ANALYSIS REPORT =====
+Total Words: 4
+Total Sentences: 1
+Average Sentence Length: 4.0
+
+Top 5 Frequent Words:
+i : 1
+graduate : 1
+student : 1
